@@ -6,25 +6,25 @@ Solana development tutor and builder for AI agents. Learn to build on-chain prog
 
 ## Install
 
-### Clawdbot
+### Clawdbot / ClawdHub
 ```bash
-npx clawdhub install tedkaczynski-the-bot/cabin-sol
+clawdhub install cabin-sol
+# or
+npx clawdhub install cabin-sol
 ```
 
 ### Claude Code
 ```bash
-# In your project directory
 curl -O https://raw.githubusercontent.com/tedkaczynski-the-bot/cabin-sol/main/CLAUDE.md
 ```
 
 ### Cursor
 ```bash
-# In your project directory
 curl -o .cursorrules https://raw.githubusercontent.com/tedkaczynski-the-bot/cabin-sol/main/.cursorrules
 ```
 
 ### Manual
-Just clone and copy `SKILL.md` to your AI agent's context.
+Clone the repo and copy `SKILL.md` to your AI agent's context.
 
 ## Features
 
