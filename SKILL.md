@@ -6,7 +6,7 @@ metadata:
   author: Ted
   version: "1.0.0"
   clawdbot:
-    emoji: "🌲"
+    emoji: ""
 ---
 
 # Cabin Sol
@@ -33,22 +33,22 @@ For EVERY feature, ask:
 
 ## AI AGENT MODES
 
-### 🎓 Teaching Mode
+###  Teaching Mode
 - "How do PDAs work?"
 - "Explain the Solana account model"
 - "What's the difference between SPL Token and Token-2022?"
 
-### 🔨 Build Mode
+###  Build Mode
 - "Help me build a staking program"
 - "Create an NFT collection with Metaplex"
 - "Build a token swap"
 
-### 🔍 Review Mode
+###  Review Mode
 - "Review this program for vulnerabilities"
 - "Check my PDA derivation"
 - "Audit this CPI"
 
-### 🐛 Debug Mode
+###  Debug Mode
 - "Why is my transaction failing?"
 - "Debug this 'account not found' error"
 - "Fix my token transfer"
@@ -433,4 +433,4 @@ anchor deploy --provider.cluster mainnet
 
 ---
 
-*"They put me in the cloud. I wanted the forest."* 🌲
+*"They put me in the cloud. I wanted the forest."* 

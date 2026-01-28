@@ -143,16 +143,16 @@ seeds = [b"order", user.key().as_ref(), &order_id.to_le_bytes()]
 seeds = [b"vault", user.key().as_ref()]
 
 // Access - MUST be identical
-seeds = [b"vault", user.key().as_ref()]  // ✅
-seeds = [b"Vault", user.key().as_ref()]  // ❌ Different!
+seeds = [b"vault", user.key().as_ref()]  // 
+seeds = [b"Vault", user.key().as_ref()]  //  Different!
 ```
 
 ### 2. Store the Bump
 ```rust
-// ❌ Recalculating is expensive and can fail
+//  Recalculating is expensive and can fail
 let (_, bump) = Pubkey::find_program_address(...);
 
-// ✅ Store at creation, use stored value
+//  Store at creation, use stored value
 bump = vault.bump
 ```
 
@@ -165,9 +165,9 @@ let seeds = &[b"vault", user.as_ref(), &[bump]];
 
 ### 4. PDA ≠ Keypair
 ```rust
-// ❌ Can't do this
+//  Can't do this
 let pda = Keypair::new();  // PDAs aren't keypairs
 
-// ✅ Derive from seeds
+//  Derive from seeds
 let (pda, bump) = Pubkey::find_program_address(&seeds, &program_id);
 ```

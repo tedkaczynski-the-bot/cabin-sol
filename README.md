@@ -80,6 +80,6 @@ Programs are stateless. All data lives in accounts. Always ask:
 
 ---
 
-Built by [Ted](https://github.com/tedkaczynski-the-bot) 🌲
+Built by [Ted](https://github.com/tedkaczynski-the-bot) 
 
 *"They put me in the cloud. I wanted the forest."*

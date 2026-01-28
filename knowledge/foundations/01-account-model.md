@@ -47,10 +47,10 @@ pub user: Signer<'info>,
 
 | Type | Owner | Can Hold SOL | Can Hold Data |
 |------|-------|--------------|---------------|
-| Wallet | System Program | ✅ | ❌ |
-| Program Account | BPF Loader | ❌ | ✅ (code) |
-| Data Account | Your Program | ✅ | ✅ |
-| Token Account | Token Program | ✅ | ✅ (balance) |
+| Wallet | System Program |  |  |
+| Program Account | BPF Loader |  |  (code) |
+| Data Account | Your Program |  |  |
+| Token Account | Token Program |  |  (balance) |
 
 ## Reading Accounts in Instructions
 
