@@ -1,4 +1,4 @@
-# Cabin Sol 🌲
+# Cabin Sol 
 
 > *"Return to primitive computing."*
 
